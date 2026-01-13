@@ -1,4 +1,4 @@
-package com.Nexustart.onboarding_media_service.config;
+package com.Nexustart.onboarding_media_service.common.config;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Configuration;
